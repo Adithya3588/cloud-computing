@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sahyadri College of Engineering & Management</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#eef5fb;
+color:#333;
+}
+
+header{
+height:100vh;
+background:linear-gradient(rgba(0,35,90,.75),rgba(0,35,90,.75)),
+url("https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+color:white;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 8%;
+background:rgba(0,0,0,.35);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+nav h2{
+font-size:30px;
+letter-spacing:1px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+font-weight:500;
+}
+
+.hero h1{
+font-size:55px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:19px;
+max-width:800px;
+line-height:1.8;
+}
+
+.btn{
+display:inline-block;
+margin-top:35px;
+padding:14px 35px;
+background:#ffb703;
+color:#000;
+text-decoration:none;
+border-radius:50px;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-4px);
+}
+
+section{
+padding:70px 8%;
+}
+
+.title{
+font-size:38px;
+text-align:center;
+margin-bottom:20px;
+color:#003566;
+}
+
+.subtitle{
+text-align:center;
+max-width:900px;
+margin:auto;
+line-height:1.9;
+color:#555;
+margin-bottom:40px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:18px;
+box-shadow:0 12px 30px rgba(0,0,0,.08);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#003566;
+}
+
+.highlight{
+background:linear-gradient(135deg,#003566,#00509d);
+color:white;
+}
+
+footer{
+background:#001d3d;
+color:white;
+text-align:center;
+padding:40px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:38px;
+}
+
+.hero p{
+font-size:17px;
+}
+
+nav{
+flex-direction:column;
+}
+
+nav ul{
+margin-top:15px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<h2>SAHYADRI</h2>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#vision">Vision</a></li>
+<li><a href="#mission">Mission</a></li>
+<li><a href="#clouds">Clouds Club</a></li>
+</ul>
+
+</nav>
+
+<header>
+
+<div class="hero">
+
+<h1>Sahyadri College of Engineering & Management</h1>
+
+<p>
+Empowering students with quality education, innovation, leadership,
+research, entrepreneurship, and industry-focused learning to build
+future-ready engineers capable of creating meaningful impact on society.
+</p>
+
+<a href="#about" class="btn">Explore More</a>
+
+</div>
+
+</header>
+
+<section id="about">
+
+<h2 class="title">About the College</h2>
+
+<p class="subtitle">
+
+Sahyadri College of Engineering & Management, Mangaluru, is one of
+Karnataka's premier autonomous engineering institutions committed to
+academic excellence, innovation, research, and holistic student
+development. The institution offers undergraduate, postgraduate, and
+doctoral programmes across multiple engineering and management
+disciplines.
+
+With modern laboratories, experienced faculty members, innovation
+centres, startup incubation support, industry collaborations,
+professional societies, and an excellent placement ecosystem, Sahyadri
+provides students with an environment that encourages creativity,
+critical thinking, leadership, and lifelong learning.
+
+The college actively promotes project-based learning, internships,
+research publications, technical events, entrepreneurship, and community
+engagement, ensuring that graduates are equipped with both technical
+knowledge and professional skills required by today's rapidly evolving
+global industries.
+
+</p>
+
+</section>
+
+<section id="vision">
+
+<h2 class="title">Vision</h2>
+
+<div class="card highlight">
+
+<p style="line-height:2;font-size:17px;">
+
+To become a globally recognized institution of excellence in engineering,
+technology, management, and research by nurturing competent professionals,
+ethical leaders, innovative thinkers, and socially responsible citizens
+who contribute towards sustainable development and technological
+advancement.
+
+</p>
+
+</div>
+
+</section>
+
+<section id="mission">
+
+<h2 class="title">Mission</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Quality Education</h3>
+<p>
+Deliver high-quality education through modern teaching methodologies,
+industry-oriented curriculum, and outcome-based learning practices.
+</p>
+</div>
+
+<div class="card">
+<h3>Innovation & Research</h3>
+<p>
+Promote innovation, interdisciplinary research, entrepreneurship,
+startups, and intellectual growth by providing world-class facilities
+and research opportunities.
+</p>
+</div>
+
+<div class="card">
+<h3>Industry Connect</h3>
+<p>
+Strengthen collaborations with industries and professional organizations
+to provide internships, training programmes, live projects, and
+excellent placement opportunities.
+</p>
+</div>
+
+<div class="card">
+<h3>Ethics & Leadership</h3>
+<p>
+Develop socially responsible engineers with strong ethical values,
+leadership qualities, communication skills, and a commitment to lifelong
+learning.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="clouds">
+
+<h2 class="title">About Clouds Club</h2>
+
+<p class="subtitle">
+
+Clouds Club is the flagship technical community of the Department of
+Computer Science & Engineering that provides students with opportunities
+to explore emerging technologies beyond the classroom. The club serves
+as a platform where passionate learners collaborate, innovate, and grow
+through practical learning experiences.
+
+The club regularly organizes coding competitions, technical workshops,
+cloud computing sessions, AI and machine learning talks, cybersecurity
+events, hackathons, industrial interactions, project exhibitions, and
+peer learning activities. Students are encouraged to work on real-world
+projects while enhancing their problem-solving, teamwork, leadership,
+and communication skills.
+
+Clouds Club also promotes open-source contributions, research culture,
+technical blogging, innovation challenges, and networking with industry
+experts, enabling students to become confident professionals ready for
+future technologies.
+
+</p>
+
+<div class="grid">
+
+<div class="card">
+<h3>Activities</h3>
+<p>
+Hackathons, coding contests, technical workshops, seminars,
+project showcases, cloud technology sessions, AI events,
+GitHub collaborations, and student mentoring.
+</p>
+</div>
+
+<div class="card">
+<h3>Objectives</h3>
+<p>
+Encourage innovation, improve technical skills, develop leadership,
+promote teamwork, and prepare students for higher education,
+research, entrepreneurship, and successful careers.
+</p>
+</div>
+
+<div class="card">
+<h3>Learning Environment</h3>
+<p>
+The club provides a collaborative ecosystem where students learn,
+share ideas, build projects, solve real-world problems, and inspire
+each other through continuous learning and innovation.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">A Place Where Futures Are Built</h2>
+
+<p class="subtitle">
+
+Sahyadri College of Engineering & Management continues to inspire
+thousands of students by combining academic excellence with innovation,
+industry collaboration, research, and leadership. Through dedicated
+faculty, active student communities like the Clouds Club, and a vibrant
+learning ecosystem, the institution prepares future engineers who are
+ready to address global challenges with confidence, creativity, and
+integrity.
+
+Together, we learn, innovate, lead, and create a brighter tomorrow.
+
+</p>
+
+</section>
+
+<footer>
+
+<h2>Sahyadri College of Engineering & Management</h2>
+
+<p style="margin-top:10px;">
+Innovation • Excellence • Leadership • Research
+</p>
+
+<p style="margin-top:20px;">
+© 2026 Sahyadri College of Engineering & Management. All Rights Reserved.
+</p>
+
+</footer>
+
+</body>
+</html>
